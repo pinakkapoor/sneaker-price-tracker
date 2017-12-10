@@ -39,7 +39,7 @@ def scrape_stockx(query, max_results=20):
     }
 
     try:
-        resp = requests.get(search_url, params=params, headers=HEADERS, timeout=10)
+        resp = requests.get(search_url, params=params, headers=HEADERS, timeout=15)
         if resp.status_code == 403:
             print('[stockx] got blocked (403). try again later or use a proxy')
             return results
@@ -193,7 +193,7 @@ def main():
         results = scrape_stockx(args.query, args.max_results)
         all_results.extend(results)
         if args.source == 'all':
-            time.sleep(2)  # don't hammer
+            time.sleep(3)  # stockx will block you
 
     if args.source in ('ebay', 'all'):
         results = scrape_ebay(args.query, args.max_results)
