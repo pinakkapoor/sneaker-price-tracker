@@ -38,3 +38,5 @@ pip install -r requirements.txt
 - stockx doesn't have an official public api, so the scraper uses their browse endpoint. they might block you if you hit it too hard. add delays between requests
 - ebay scraping gets completed/sold listings which is the closest thing to actual market price
 - the profit analysis assumes stockx seller fees (~9.5%) + $14 shipping. adjust in analyze.py if you sell elsewhere
+
+might add goat support later if their site is scrapable
