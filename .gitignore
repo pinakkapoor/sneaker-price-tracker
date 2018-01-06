@@ -1,5 +1,6 @@
-*.csv
 *.png
+# ignore scraped data but keep sample
+!sample_data/
 __pycache__/
 *.pyc
 .env
